@@ -1,0 +1,13 @@
+{
+  "itemGroup.infinitystones.main": "Infinity Stones",
+  "item.infinitystones.reality_stone": "Reality Stone",
+  "item.infinitystones.time_stone": "Time Stone",
+  "item.infinitystones.space_stone": "Space Stone",
+  "item.infinitystones.power_stone": "Power Stone",
+  "item.infinitystones.mind_stone": "Mind Stone",
+  "item.infinitystones.soul_stone": "Soul Stone",
+  "item.infinitystones.infinity_gauntlet": "Infinity Gauntlet",
+  "item.infinitystones.reality_sword": "Reality Sword",
+  "advancement.infinitystones.i_am_ironman.title": "I am Ironman",
+  "advancement.infinitystones.i_am_ironman.description": "Snap your fingers with the Infinity Gauntlet"
+}

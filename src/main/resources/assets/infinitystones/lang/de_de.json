@@ -1,0 +1,13 @@
+{
+  "itemGroup.infinitystones.main": "Unendlichkeitssteine",
+  "item.infinitystones.reality_stone": "Realitätsstein",
+  "item.infinitystones.time_stone": "Zeitstein",
+  "item.infinitystones.space_stone": "Raumstein",
+  "item.infinitystones.power_stone": "Machtstein",
+  "item.infinitystones.mind_stone": "Gedankenstein",
+  "item.infinitystones.soul_stone": "Seelenstein",
+  "item.infinitystones.infinity_gauntlet": "Unendlichkeits-Handschuh",
+  "item.infinitystones.reality_sword": "Realitätsschwert",
+  "advancement.infinitystones.i_am_ironman.title": "I am Ironman",
+  "advancement.infinitystones.i_am_ironman.description": "Schnipse mit dem Unendlichkeits-Handschuh"
+}
