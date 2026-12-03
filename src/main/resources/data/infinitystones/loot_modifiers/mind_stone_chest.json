@@ -1,0 +1,12 @@
+{
+  "type": "infinitystones:chest_stone",
+  "conditions": [],
+  "tables": [
+    "minecraft:chests/bastion_treasure",
+    "minecraft:chests/bastion_other",
+    "minecraft:chests/bastion_bridge",
+    "minecraft:chests/bastion_hoglin_stable"
+  ],
+  "item": "infinitystones:mind_stone",
+  "key": "mind_stone"
+}

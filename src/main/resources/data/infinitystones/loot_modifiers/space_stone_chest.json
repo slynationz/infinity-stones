@@ -1,0 +1,7 @@
+{
+  "type": "infinitystones:chest_stone",
+  "conditions": [],
+  "tables": ["minecraft:chests/end_city_treasure"],
+  "item": "infinitystones:space_stone",
+  "key": "space_stone"
+}
