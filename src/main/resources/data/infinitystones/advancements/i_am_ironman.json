@@ -1,0 +1,16 @@
+{
+  "display": {
+    "icon": { "item": "infinitystones:infinity_gauntlet" },
+    "title": { "translate": "advancement.infinitystones.i_am_ironman.title" },
+    "description": { "translate": "advancement.infinitystones.i_am_ironman.description" },
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "snap": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [ ["snap"] ]
+}
