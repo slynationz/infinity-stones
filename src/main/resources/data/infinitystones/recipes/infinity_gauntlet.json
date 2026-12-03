@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "infinitystones:reality_stone" },
+    { "item": "infinitystones:time_stone" },
+    { "item": "infinitystones:space_stone" },
+    { "item": "infinitystones:power_stone" },
+    { "item": "infinitystones:mind_stone" },
+    { "item": "infinitystones:soul_stone" },
+    { "item": "minecraft:netherite_ingot" },
+    { "item": "minecraft:netherite_ingot" },
+    { "item": "minecraft:netherite_ingot" }
+  ],
+  "result": { "item": "infinitystones:infinity_gauntlet" }
+}
